@@ -1,0 +1,4 @@
+sudo systemctl enable resiver.service
+sudo systemctl start resiver.service
+systemctl status resiver.service
+systemctl stop resiver.service

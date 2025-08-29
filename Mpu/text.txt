@@ -1,0 +1,11 @@
+Accelerometer offsets: ax_offset=-1.9943688964843749, ay_offset=-2.00937255859375, az_offset=-2.0557861328125
+Gyroscope offsets: gx_offset=-1.399810791015625, gy_offset=1.482330322265625, gz_offset=-1.0972900390625
+
+Accelerometer offsets: ax_offset=-1.9941574707031249, ay_offset=-2.0097277832031253, az_offset=-2.05098193359375
+Gyroscope (Uncalibrated): [-1.5869140625, 1.373291015625, -0.335693359375]
+
+
+fix
+
+Accelerometer offsets: ax_offset=1.0025690917968750338, ay_offset=1.005380371093750003, az_offset=-0.02664208984375005
+Gyroscope offsets: gx_offset=-1.525787353515625, gy_offset=1.486468505859375, gz_offset=-0.779571533203125

@@ -1,0 +1,16 @@
+// dont forget this command before geting a packege
+sudo apt update
+
+// how to make python env
+python3 -m venv gps-env
+
+// activate python env
+source gps-env/bin/activate
+
+// diactivate python env
+deactivate
+
+// to check mpu connection
+sudo apt install -y i2c-tools
+i2cdetect -y 1
+// if the outpute has 68 in it then we are good
